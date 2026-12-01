@@ -35,42 +35,9 @@
 
     <!-- Bio Lines -->
     <g transform="translate(0, 124)">
-      <rect x="0" y="0" width="468" height="68" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#f9bfd4" stroke-width="1.2"/>
+      <rect x="0" y="0" width="820" height="68" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#f9bfd4" stroke-width="1.2"/>
       <text x="16" y="26" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#6b334d">✨ 自己没啥技术，这些项目都是和 AI 一步步磨出来的</text>
       <text x="16" y="49" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#6b334d">🌸 慢慢搭一个「有记忆、能语音聊天」的 AI 小伙伴</text>
     </g>
-  </g>
-
-  <!-- Right Original Pastel Illustration: Memory River + Voice Wave Orb -->
-  <g transform="translate(556, 26)">
-    <rect x="0" y="0" width="314" height="208" rx="20" fill="#ffffff" fill-opacity="0.76" stroke="#f9bfd4" stroke-width="1.5"/>
-
-    <!-- Soft Glow -->
-    <circle cx="157" cy="96" r="64" fill="#ffe4f0" opacity="0.7"/>
-    <circle cx="157" cy="96" r="46" fill="#ffd1e6" opacity="0.55"/>
-
-    <!-- Flowing Memory Ribbon -->
-    <path d="M 24 128 C 72 86, 118 136, 158 96 C 198 56, 238 112, 290 74" fill="none" stroke="url(#stream)" stroke-width="9" stroke-linecap="round"/>
-    <path d="M 32 128 C 76 90, 120 134, 158 96 C 196 58, 236 110, 282 76" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="7 7" opacity="0.8"/>
-
-    <!-- Cute Waveform Bars Inside Orb -->
-    <g transform="translate(125, 72)">
-      <rect x="0"  y="16" width="8" height="18" rx="4" fill="#ff8fb8"/>
-      <rect x="14" y="6"  width="8" height="38" rx="4" fill="#ff7aa8"/>
-      <rect x="28" y="0"  width="8" height="50" rx="4" fill="url(#pill)"/>
-      <rect x="42" y="8"  width="8" height="34" rx="4" fill="#e879f9"/>
-      <rect x="56" y="14" width="8" height="22" rx="4" fill="#c084fc"/>
-    </g>
-
-    <!-- Sakura Petals & Sparkles -->
-    <ellipse cx="64" cy="48" rx="5.5" ry="3" transform="rotate(-25 64 48)" fill="#ff9ec2"/>
-    <ellipse cx="250" cy="144" rx="5.5" ry="3" transform="rotate(20 250 144)" fill="#ffb3cf"/>
-    <ellipse cx="92" cy="158" rx="4.5" ry="2.5" transform="rotate(-15 92 158)" fill="#d8b4fe"/>
-    <path d="M 258 34 L 260 40 L 266 42 L 260 44 L 258 50 L 256 44 L 250 42 L 256 40 Z" fill="#f472b6"/>
-    <path d="M 48 82 L 49.5 86 L 53.5 87.5 L 49.5 89 L 48 93 L 46.5 89 L 42.5 87.5 L 46.5 86 Z" fill="#c084fc"/>
-
-    <!-- Bottom Pill -->
-    <rect x="54" y="164" width="206" height="26" rx="13" fill="url(#pill)"/>
-    <text x="157" y="181" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#ffffff">VOICE × MEMORY × AGENT</text>
   </g>
 </svg>
