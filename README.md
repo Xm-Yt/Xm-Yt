@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg?v=4" alt="Xm-Yt Profile Hero" width="100%" />
+<img src="assets/profile-hero.svg?v=5" alt="Xm-Yt Profile Hero" width="100%" />
 
 <br />
 
