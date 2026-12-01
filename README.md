@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" alt="Xm-Yt Profile Hero" width="100%" />
+<img src="assets/profile-hero.svg?v=2" alt="Xm-Yt Profile Hero" width="100%" />
 
 <br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Xm-Yt-ff7aa8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xm-Yt)
+[![GitHub](https://img.shields.io/badge/GitHub-Xm--Yt-ff7aa8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xm-Yt)
 [![Studio](https://img.shields.io/badge/Building-Voice_%C3%97_Memory_%C3%97_Agent-c084fc?style=for-the-badge)](#开源项目)
 
 </div>
 
 ---
 
-<img src="assets/studio-bento.svg" alt="Xingmeng Studio Bento" width="100%" />
+<img src="assets/studio-bento.svg?v=2" alt="Xingmeng Studio Bento" width="100%" />
 
 ---
 
