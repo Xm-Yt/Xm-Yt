@@ -77,7 +77,7 @@
     <rect width="398" height="208" rx="20" fill="url(#cardRight)" stroke="#e9d5ff" stroke-width="1.8"/>
     <rect x="20" y="18" width="136" height="24" rx="12" fill="#c084fc"/>
     <text x="88" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#ffffff" letter-spacing="0.8">TOOLKIT</text>
-    <text x="168" y="34" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#5b233d">常用技术栈</text>
+    <text x="168" y="34" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#5b233d">项目用到的技术</text>
 
     <!-- Custom Pastel Pills -->
     <g transform="translate(20, 58)">

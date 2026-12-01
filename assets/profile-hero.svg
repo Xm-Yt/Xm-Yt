@@ -31,13 +31,13 @@
     <text x="29" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#9d3b66">@Xm-Yt</text>
 
     <text x="0" y="76" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="900" fill="#5b233d">Hello, I'm Xingmeng</text>
-    <text x="2" y="104" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#9d3b66">独立开发者 · 专注实时语音交互与 AI 长期记忆基础设施</text>
+    <text x="2" y="104" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#9d3b66">AI 爱好者 · 喜欢和 AI 一起折腾有意思的小工具</text>
 
     <!-- Bio Lines -->
     <g transform="translate(0, 124)">
       <rect x="0" y="0" width="468" height="68" rx="14" fill="#ffffff" fill-opacity="0.72" stroke="#f9bfd4" stroke-width="1.2"/>
-      <text x="16" y="26" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#6b334d">✨ 把「AI 能聊两句」做成「有记忆、有温度、能实时通话的伙伴」</text>
-      <text x="16" y="49" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#6b334d">🛠️ Node.js ESM · WebAudio AudioWorklet · Episodic Memory · Python</text>
+      <text x="16" y="26" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#6b334d">✨ 自己没啥技术，这些项目都是和 AI 一步步磨出来的</text>
+      <text x="16" y="49" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#6b334d">🌸 慢慢搭一个「有记忆、能语音聊天」的 AI 小伙伴</text>
     </g>
   </g>
 
