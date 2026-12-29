@@ -16,5 +16,5 @@
 
 | 项目 | 干嘛的 | 技术栈 |
 |---|---|---|
-| **[Memory River](https://github.com/Xm-Yt/memory-river)** | 给 AI 用的记忆与上下文引擎，带时间衰减、检索和防编造核验 | `Node.js` · `JSONL` · `ONNX` |
-| **[Live Voice Gateway](https://github.com/Xm-Yt/live-voice-gateway)** | 低延迟实时语音通话网关，支持随时打断和自由换模型 | `Node.js` · `WebSocket` · `AudioWorklet` |
+| **[Memory River](https://github.com/Xm-Yt/memory-river)** | 给 AI 用的记忆与上下文引擎，带哈希链删除账本、热冷混合检索、前缀缓存分离和防编造核验 | `Node.js` · `TypeScript` · `JSONL` · `ONNX` |
+| **[Live Voice Gateway](https://github.com/Xm-Yt/live-voice-gateway)** | 低延迟实时语音通话网关，支持随时打断、Silero 神经 VAD、声纹识别和统一插件钩子 | `Node.js` · `WebSocket` · `AudioWorklet` · `ONNX` |
